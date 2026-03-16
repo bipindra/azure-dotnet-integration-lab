@@ -36,7 +36,13 @@ azure-dotnet-integration-lab/
 │   ├── 09-Observability-AppInsights-Otel/          # App Insights + OTel (scaffolded)
 │   ├── 10-ApiManagement-APIM/           # API Management (scaffolded)
 │   ├── 11-Caching-Redis/                 # Redis Cache (scaffolded)
-│   └── 12-Advanced-AKS-Keda-ServiceBus/  # AKS + KEDA (scaffolded, expensive!)
+│   ├── 12-Advanced-AKS-Keda-ServiceBus/  # AKS + KEDA (scaffolded, expensive!)
+│   ├── 13-AI-OpenAI-Chat/                # Azure OpenAI chat completions
+│   ├── 14-AI-OpenAI-Embeddings/          # Azure OpenAI embeddings
+│   ├── 15-AI-Search-Vector/              # AI Search vector search
+│   ├── 16-AI-DocumentIntelligence/       # Document Intelligence (Read/Layout)
+│   ├── 17-AI-Speech-TTS/                 # Speech text-to-speech
+│   └── 18-AI-Vision-ImageAnalysis/       # Vision image analysis (tags, caption)
 ├── infra/                                # Shared infrastructure modules
 ├── .github/workflows/                    # CI/CD pipelines
 └── AzureIntegrationLab.sln              # Visual Studio solution
@@ -59,6 +65,12 @@ azure-dotnet-integration-lab/
 | 10 | **ApiManagement-APIM** | 🚧 Scaffolded | API Management policies | ~$3-50 |
 | 11 | **Caching-Redis** | 🚧 Scaffolded | Redis cache-aside pattern | ~$15 |
 | 12 | **AKS-Keda** | 🚧 Scaffolded | AKS + KEDA autoscaling | ⚠️ ~$100+ |
+| 13 | **AI-OpenAI-Chat** | ✅ Complete | Azure OpenAI chat completions | Pay-per-use |
+| 14 | **AI-OpenAI-Embeddings** | ✅ Complete | Azure OpenAI embeddings | Pay-per-use |
+| 15 | **AI-Search-Vector** | ✅ Complete | AI Search vector index + query | Free tier / pay-per-use |
+| 16 | **AI-DocumentIntelligence** | ✅ Complete | Document Intelligence prebuilt Read | Free tier / pay-per-use |
+| 17 | **AI-Speech-TTS** | ✅ Complete | Speech text-to-speech to file | Free tier / pay-per-use |
+| 18 | **AI-Vision-ImageAnalysis** | ✅ Complete | Vision image tags + caption | Free tier / pay-per-use |
 
 **Legend:**
 - ✅ Complete: Fully implemented with code, infra, and docs
@@ -162,6 +174,8 @@ All projects follow consistent patterns:
 - **Cost Warnings**: Project 12 (AKS) has significant costs
 
 **Estimated total cost for all projects (if all deployed simultaneously): ~$30-50/month**
+
+**Azure AI (13–18):** OpenAI (chat, embeddings), AI Search, Document Intelligence, Speech, and Vision are pay-per-use or have limited free tiers. Use smallest SKUs and teardown when not in use to avoid ongoing cost.
 
 **Recommended**: Deploy one project at a time, test, then teardown before moving to the next.
 

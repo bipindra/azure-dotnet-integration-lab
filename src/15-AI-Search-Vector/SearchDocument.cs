@@ -1,0 +1,9 @@
+namespace AISearchVector;
+
+public class SearchDocument
+{
+    public string Id { get; set; } = string.Empty;
+    public string Title { get; set; } = string.Empty;
+    public string Content { get; set; } = string.Empty;
+    public IReadOnlyList<float> ContentVector { get; set; } = Array.Empty<float>();
+}
