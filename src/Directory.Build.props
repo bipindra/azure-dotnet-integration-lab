@@ -13,13 +13,13 @@
     <AzureIdentityVersion>1.13.1</AzureIdentityVersion>
     <AzureCoreVersion>1.44.1</AzureCoreVersion>
     <MicrosoftExtensionsVersion>9.0.0</MicrosoftExtensionsVersion>
-    <MicrosoftExtensionsAbstractionsVersion>9.0.0</MicrosoftExtensionsAbstractionsVersion>
+    <MicrosoftExtensionsAbstractionsVersion>10.0.5</MicrosoftExtensionsAbstractionsVersion>
     <MicrosoftExtensionsConfigurationVersion>9.0.0</MicrosoftExtensionsConfigurationVersion>
     <MicrosoftExtensionsConfigurationJsonVersion>9.0.0</MicrosoftExtensionsConfigurationJsonVersion>
     <MicrosoftExtensionsDIVersion>9.0.0</MicrosoftExtensionsDIVersion>
     <MicrosoftExtensionsHostingVersion>9.0.0</MicrosoftExtensionsHostingVersion>
     <MicrosoftExtensionsLoggingVersion>9.0.0</MicrosoftExtensionsLoggingVersion>
-    <MicrosoftExtensionsOptionsVersion>9.0.0</MicrosoftExtensionsOptionsVersion>
+    <MicrosoftExtensionsOptionsVersion>10.0.5</MicrosoftExtensionsOptionsVersion>
     <PollyVersion>8.5.0</PollyVersion>
   </PropertyGroup>
 
